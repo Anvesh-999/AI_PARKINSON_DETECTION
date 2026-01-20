@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+
+body {
+  @apply bg-[#0b0f1a] text-white;
+}
+@keyframes progress {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+.animate-progress {
+  animation: progress 6s linear forwards;
+}
+/* ---------- PDF MODE: FORCE RGB COLORS ---------- */
+.pdf-mode *,
+.pdf-mode *::before,
+.pdf-mode *::after {
+  color: rgb(255, 255, 255) !important;
+  background-color: rgb(17, 24, 39) !important;
+  border-color: rgb(55, 65, 81) !important;
+}
+
+.pdf-mode .text-green-400 {
+  color: rgb(74, 222, 128) !important;
+}
+
+.pdf-mode .text-yellow-400 {
+  color: rgb(250, 204, 21) !important;
+}
+
+.pdf-mode .text-red-400 {
+  color: rgb(248, 113, 113) !important;
+}
+
+.pdf-mode .bg-red-600 {
+  background-color: rgb(220, 38, 38) !important;
+}
+
+.pdf-mode .bg-blue-600 {
+  background-color: rgb(37, 99, 235) !important;
+}

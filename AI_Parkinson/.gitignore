@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments (ALL levels)
+venv/
+env/
+*/venv/
+*/env/
+
+# ML artifacts
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Tensorflow / compiled
+*.dll
+*.pyd
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
